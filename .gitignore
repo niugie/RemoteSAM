@@ -1,0 +1,31 @@
+# Weights & local downloads (too large for git)
+pretrained_weights/
+*.pth
+*.pt
+*.ckpt
+*.bin
+*.safetensors
+
+# Run outputs / logs
+outputs_infer/
+logs/
+*.out
+*.err
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# HPC / conda leftovers
+.conda/
+*.jsub.bak
